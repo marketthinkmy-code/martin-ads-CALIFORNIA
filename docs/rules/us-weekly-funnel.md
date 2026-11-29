@@ -357,6 +357,14 @@ lessons apply there.
   「待关」 in the report and do NOT pause yet; pause at the next scheduled check (≥ 5 h later) only if,
   after a fresh re-read, it still meets the rule. Exception: spend ≥ RM150 with 0 registrations → pause
   immediately. On the last check before the live-day pause the normal rule applies without waiting.
+- 11/29 operator target 「撇开 engagement 广告，我要总花费预算去到 5000」: conversion spend ≥ RM5,000 by
+  12/3 09:00 (≈ RM870/day from 11/29 22:00). WORKING RULE (operator 2026-11-29, after I started a build
+  unasked): when the operator gives a budget, PROPOSE the structure and the reasons first — never build
+  until they approve it. The scale-up build had already run (PAUSED); operator 「留着，照这个结构，今晚
+  22:00 开」. Structure (scripts/build_west_dec2_scale.py): Broad A+ CBO 放量 120249440516720259 (CBO
+  RM520/day, ad set 120249440516800259, Broad A+ targeting, ads 新V5 / 新V6 / 新馬 V7); interest campaign
+  + B&I × 新V6 120249440517550259 and Parents 13-17 + Engaged × 新V6 120249440518800259 (RM50 each);
+  新V5 / 新V6 RM60 → RM72 at 11/30 00:01. Switch-on scheduled MYT 11/29 22:00.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
