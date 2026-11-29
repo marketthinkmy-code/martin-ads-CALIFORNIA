@@ -349,6 +349,14 @@ lessons apply there.
 - 11/29 05:13 Broad A+ 新V5 (RM238 / 2, CPL 119), 新V6 (RM239 / 2, CPL 120), 新馬 V7 (RM227 / 2,
   CPL 113) paused by the CPL > RM100 rule — no new registrations for ~2 days over the Black Friday
   weekend. Left running: B&I (V1) RM60 (3 reg, CPL ≈ 78), B&I × 新馬 V7 RM50 (1 reg at RM53 after 7 h).
+- 11/29 10:13 Meta back-filled late registrations: 新V5 2 → 3 (CPL ≈ 79), 新V6 2 → 3 (CPL ≈ 78) — the
+  05:13 pauses were premature. Operator 「照你建議」: both re-activated at RM60/day; 新馬 V7 stays paused
+  (still 2 reg, CPL ≈ 111).
+- RULE CHANGE (operator 2026-11-29, 「照你建議」) — pause confirmation for attribution lag: when a
+  conversion ad set first meets the pause rule (spend ≥ RM100 with 0 reg, or CPL > RM100), mark it
+  「待关」 in the report and do NOT pause yet; pause at the next scheduled check (≥ 5 h later) only if,
+  after a fresh re-read, it still meets the rule. Exception: spend ≥ RM150 with 0 registrations → pause
+  immediately. On the last check before the live-day pause the normal rule applies without waiting.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
