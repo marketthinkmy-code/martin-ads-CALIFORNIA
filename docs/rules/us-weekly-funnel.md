@@ -365,6 +365,10 @@ lessons apply there.
   RM520/day, ad set 120249440516800259, Broad A+ targeting, ads 新V5 / 新V6 / 新馬 V7); interest campaign
   + B&I × 新V6 120249440517550259 and Parents 13-17 + Engaged × 新V6 120249440518800259 (RM50 each);
   新V5 / 新V6 RM60 → RM72 at 11/30 00:01. Switch-on scheduled MYT 11/29 22:00.
+  Operator answers 11/29: (1) 「去掉」 — Audience Network removed from the CBO 放量 ad set (13:04, read
+  back: FB/IG/WhatsApp/Threads, Advantage+ audience still ON); (2) A — Parents 13-17 + Engaged keeps the
+  historic OR structure (teen parents OR Engaged Shoppers); (3) 「加回 CBO」 — money freed by rule pauses
+  goes to the CBO 放量 budget to stay on the RM5,000 path; the bot proposes the amount, operator approves.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
