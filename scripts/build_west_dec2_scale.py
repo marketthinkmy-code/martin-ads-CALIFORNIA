@@ -71,10 +71,18 @@ def main() -> None:
     print(f"== campaign {cid} {CBO_NAME} ==", flush=True)
     aname = "Broad A+ | 州级 CA+WA | V5+V6+V7"
     have = {r["name"]: r["id"] for r in g._get_all(f"{cid}/adsets", {"fields": "id,name"})}
-    asid = have.get(aname) or g.create_adset(
-        ACCT, campaign_id=cid, name=aname, end_time=END_TIME, optimization_goal="OFFSITE_CONVERSIONS",
-        billing_event="IMPRESSIONS", promoted_object=PROMO, targeting=broad_targeting(), status="PAUSED")["id"]
-    print(f"  ad set {asid} {aname}", flush=True)
+    # operator 2026-11-29 「去掉」: no Audience Network — FB / IG / WhatsApp / Threads only
+    cbo_tgt = dict(broad_targeting(), publisher_platforms=["facebook", "instagram", "whatsapp", "threads"])
+    asid = have.get(aname)
+    if asid:
+        g._request("POST", asid, data={"targeting": json.dumps(cbo_tgt)})
+        print(f"  ad set {asid} targeting updated (no Audience Network)", flush=True)
+    else:
+        asid = g.create_adset(
+            ACCT, campaign_id=cid, name=aname, end_time=END_TIME, optimization_goal="OFFSITE_CONVERSIONS",
+            billing_event="IMPRESSIONS", promoted_object=PROMO, targeting=cbo_tgt, status="PAUSED")["id"]
+    t = g._request("GET", asid, params={"fields": "targeting"})["targeting"]
+    print(f"  ad set {asid} {aname} platforms {t.get('publisher_platforms')} adv {t.get('targeting_automation')}", flush=True)
     time.sleep(3)
     ensure_ads(g, asid, [V5, V6, V7])
 
