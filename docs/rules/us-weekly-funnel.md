@@ -397,6 +397,15 @@ lessons apply there.
   - 16:46 recheck: both ad sets still PAUSED. Operator: 「开」 → the bot set 120249450761260259 and
     120249450834250259 ACTIVE (adbot-set-status run 46386418082, ~17:00 MYT). Read-back: all 9 campaigns,
     9 ad sets and 39 ads ACTIVE (earlier in-review ads approved).
+- 11/30 21:13 report: Broad A+ 新V6 RM328 / 3 (CPL 109) and Parents 13-17 × 新V6 RM108 / 1 hit the line → 「待关」.
+  Register sheet (12/3 rows, 20 so far, 55% 10+): 新V5 0/5 registrants with a 10+ child (all 3–9);
+  新V6 Broad 3/3 are 10+. Operator 「照你建议」:
+  - Broad A+ 新V6 120249369801570259 is exempt from the raw-CPL rule this week. It is judged on cost per
+    10+ registration from the Register sheet. Pause it only if cost per 10+ registration > RM150, or if it
+    spends another RM100 after 11/30 21:13 with no new 10+ registration.
+  - Parents 13-17 × 新V6 follows the normal rule.
+  - 新V5 +20% (scheduled 12/1 00:01) cancelled: its registrants are all under-10.
+  - Lesson for future weeks: judge on cost per 10+ registration, not raw CPL (see Lead quality).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
