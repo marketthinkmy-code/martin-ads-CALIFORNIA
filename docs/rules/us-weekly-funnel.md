@@ -377,6 +377,13 @@ lessons apply there.
   新V6 (same audience + same video) — 「A. 守 CPL」. RM5,000 target dropped; nothing new built; run
   what is live to 12/3 09:00 (≈ RM3,500 conversion). 新V5 +20% (RM60 → RM72) still scheduled for
   12/1 00:01 (4 reg, CPL ≈ 77).
+- 11/30 operator: 9 new-video CBO campaigns for West (「美国新视频 8 支 拆分成 2 campaigns CBO 1-1-4 …
+  新馬视频 5 支 … CBO 1-1-5」 × Broad A+ / F&R / Parents 3-17 + Engaged; 「美西，照你的分组，每个 RM60」).
+  Groups: A = 新V5 / 新V6 / 新V8 / 新V7, B = 新V1–V4 (by EM 11/12-week results); 新馬 H1 / V7 / V8 / V9 / V10.
+  Built by scripts/build_west_dec2_newvid9.py (新馬 H1 / V8 / V9 / V10 uploaded from Drive, first time in
+  West). WORKING RULE (operator 2026-11-30): 「你建好了，paused，给我检查了，我才自己手动开」 — the
+  bot builds PAUSED and reports IDs; the operator reviews and switches on by hand. Never switch new
+  builds on unless the operator explicitly asks the bot to.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
