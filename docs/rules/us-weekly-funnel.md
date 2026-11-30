@@ -384,6 +384,11 @@ lessons apply there.
   West). WORKING RULE (operator 2026-11-30): 「你建好了，paused，给我检查了，我才自己手动开」 — the
   bot builds PAUSED and reports IDs; the operator reviews and switches on by hand. Never switch new
   builds on unless the operator explicitly asks the bot to.
+  - 11/30 ~16:20 MYT the operator switched on A组 Broad A+ (campaign 120249450589690259) and A组
+    F&R (120249450634590259). Read-back: ACTIVE, RM60 CBO, end 12/3 09:00, FB/IG/WA/Threads only,
+    all 8 ads ACTIVE. Added to monitoring (pause rule judged per CBO campaign, per-ad split, >80%
+    one-ad flag, overlap watch on Broad A+ 新V5/新V6) and to the 12/3 09:00 pause / 09:05 recheck.
+    The other 7 stay PAUSED until the operator switches them on.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
