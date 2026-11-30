@@ -369,6 +369,14 @@ lessons apply there.
   back: FB/IG/WhatsApp/Threads, Advantage+ audience still ON); (2) A — Parents 13-17 + Engaged keeps the
   historic OR structure (teen parents OR Engaged Shoppers); (3) 「加回 CBO」 — money freed by rule pauses
   goes to the CBO 放量 budget to stay on the RM5,000 path; the bot proposes the amount, operator approves.
+- 11/29 22:00 scale-up switched on. 11/30 05:13 CBO 放量 RM343 / 1 reg and B&I (V1) RM317 / 3 →
+  「待关」; 10:13 re-read still over the line → both paused by rule (CBO 放量 RM417 / 1 — Meta put 81% of
+  its spend on 新V5, whose registrants all have children under 10; B&I (V1) RM326 / 3). Lesson: a CBO with
+  新V5 in it starves the better-quality videos; next time leave 新V5 out or cap it.
+- 11/30 operator: first 「B，新V5 加」, then — after I pointed out the new CBO would duplicate Broad A+
+  新V6 (same audience + same video) — 「A. 守 CPL」. RM5,000 target dropped; nothing new built; run
+  what is live to 12/3 09:00 (≈ RM3,500 conversion). 新V5 +20% (RM60 → RM72) still scheduled for
+  12/1 00:01 (4 reg, CPL ≈ 77).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
