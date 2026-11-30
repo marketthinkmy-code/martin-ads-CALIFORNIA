@@ -394,6 +394,9 @@ lessons apply there.
     group). But 2 ad sets were still PAUSED (campaign on, ad set off → no delivery): A组 Parents
     120249450761260259 and B组 Broad A+ 120249450834250259 — told the operator, not switched on by the bot.
     Operator on the Broad A+ 新V5/新V6 overlap: 「没事」 — report numbers only, no warning.
+  - 16:46 recheck: both ad sets still PAUSED. Operator: 「开」 → the bot set 120249450761260259 and
+    120249450834250259 ACTIVE (adbot-set-status run 46386418082, ~17:00 MYT). Read-back: all 9 campaigns,
+    9 ad sets and 39 ads ACTIVE (earlier in-review ads approved).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
