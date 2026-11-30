@@ -406,6 +406,11 @@ lessons apply there.
   - Parents 13-17 × 新V6 follows the normal rule.
   - 新V5 +20% (scheduled 12/1 00:01) cancelled: its registrants are all under-10.
   - Lesson for future weeks: judge on cost per 10+ registration, not raw CPL (see Lead quality).
+  - REVERSED the same evening (operator 11/30 ~22:40): 「我不建议按孩子 10 岁以上来算，因为不一定其他报名者不给钱，
+    你不能有偏见。」 Decisions go back to raw CPL for every ad set. 新V6 is judged on the normal rule
+    again: it stays 「待关」 (RM329 / 3, CPL ≈ 110) and is paused at the next check only if a fresh re-read still
+    meets the rule. The 新V5 +20% at 12/1 00:01 is restored with its original condition (≥3 reg and CPL ≤ RM85).
+    The 10+ share is shown in reports only as reference, never as a pause or raise criterion.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
