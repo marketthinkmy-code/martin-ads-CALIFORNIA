@@ -389,6 +389,11 @@ lessons apply there.
     all 8 ads ACTIVE. Added to monitoring (pause rule judged per CBO campaign, per-ad split, >80%
     one-ad flag, overlap watch on Broad A+ 新V5/新V6) and to the 12/3 09:00 pause / 09:05 recheck.
     The other 7 stay PAUSED until the operator switches them on.
+  - 11/30 ~16:35 MYT the operator: 「全部开了」. Build finished (run 46372954506 success; 9th campaign
+    新馬 Parents 120249451030850259 / ad set 120249451084320259). All 9 campaigns ACTIVE, 39 ads (4/4/5 per
+    group). But 2 ad sets were still PAUSED (campaign on, ad set off → no delivery): A组 Parents
+    120249450761260259 and B组 Broad A+ 120249450834250259 — told the operator, not switched on by the bot.
+    Operator on the Broad A+ 新V5/新V6 overlap: 「没事」 — report numbers only, no warning.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
