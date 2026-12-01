@@ -411,6 +411,17 @@ lessons apply there.
     again: it stays 「待关」 (RM329 / 3, CPL ≈ 110) and is paused at the next check only if a fresh re-read still
     meets the rule. The 新V5 +20% at 12/1 00:01 is restored with its original condition (≥3 reg and CPL ≤ RM85).
     The 10+ share is shown in reports only as reference, never as a pause or raise criterion.
+- 12/1 pauses by rule:
+  - 05:13: Broad A+ 新V6 (RM355 / 3, CPL 118) and Parents 13-17 × 新V6 (RM147 / 1).
+  - 10:13: B&I × 新V6 (RM128 / 1).
+  - B&I × 新馬 V7 recovered to CPL 69 after a late registration.
+- RULE CHANGE (operator 12/1 ~10:40): 「可以改成花到 RM100、0 报名就直接关，不等第二次检查。」
+  - Spend ≥ RM100 with 0 registrations → pause at once, with no 「待关」 step. This applies to ad sets and to CBO
+    campaigns at campaign level.
+  - The two-check 「待关」 step stays only for CPL > RM100 with ≥1 registration.
+  - Applied immediately: A组 F&R CBO campaign 120249450634590259 paused (RM107 / 0).
+- Operator confirmed (12/1) that the 11/30 10:22 budget raises by Thelyin Siew (B&I × 新馬 V7 and
+  Parents 13-17 × 新V6, RM50 → RM60) were the operator's own.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
