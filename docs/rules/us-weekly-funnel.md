@@ -422,6 +422,13 @@ lessons apply there.
   - Applied immediately: A组 F&R CBO campaign 120249450634590259 paused (RM107 / 0).
 - Operator confirmed (12/1) that the 11/30 10:22 budget raises by Thelyin Siew (B&I × 新馬 V7 and
   Parents 13-17 × 新V6, RM50 → RM60) were the operator's own.
+- 12/1 16:13 extra check: 6 new-video CBOs paused at ≥RM100 with 0 reg (A Broad, A Parents, B Broad, B F&R,
+  新馬 F&R, 新馬 Parents). 9-CBO total RM1,008 / 2 reg.
+- 12/2 05:13: Broad A+ 新V5 (RM432 / 4, CPL 108) and CBO 新馬 Broad A+ (RM136 / 1) paused on second check.
+  CBO B组 Parents recovered to CPL 74 after a late registration.
+- 12/2 (live day) operator: 「我会把 100 cpl 左右，有 leads的，都开起来」 then 「让他跑」. Ad sets the operator
+  re-activates are left running untouched until the 12/3 09:00 pause (reported only). Normal rules still
+  apply to the 2 never-paused ones (B&I × 新馬 V7, CBO B组 Parents).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
