@@ -467,6 +467,8 @@ lessons apply there.
   - Built by scripts/build_em_dec9_cbo.py (creatives = the running EM ads' creatives; no end_time). The bot
     switches on the 6 + A + B + C at MYT 12/3 19:00 (≈ RM470/day; RM530 from Sunday).
   - Operator checked B/C/D (12/3) and kept the 林書豪 ad set's Aug geo (IL/MA/NJ/NY/TX/Ontario) and Audience Network as is.
+  - Reporting cadence (operator 12/3 「每 2 个小时才汇报我」 → US daytime): check + report every 2 h, MYT 19:13 → 11:13
+    (06:13 → 22:13 EST); 19:13 = full report. 「待关」 confirmation needs a re-read ≥ 4 h after the first hit.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
