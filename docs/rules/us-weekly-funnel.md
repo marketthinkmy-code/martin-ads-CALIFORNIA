@@ -440,6 +440,24 @@ lessons apply there.
   LESSONS: multi-video CBOs (1-1-3/4/5, 放量) failed in West — Meta piles spend on one ad and the rest never
   learn; one-video-per-ad-set ABO did 2–3× better. Budgets started mid-KL-day spend into US night.
 
+### East+Midwest 12/9 live (MYT 12/10 09:00)
+- 11/12–11/18 EM week CPA check (12/3, 14 days on): RM5,226 / 55 reg → 0 paid students from that week's
+  registrants. The 11/19 live's 1 sale (USD 997) was an Aug lead (Food兴趣 1-1-4, MAR Video 5 林書豪story).
+- WORKING RULES (operator 2026-12-03):
+  - 「不要重新建，而是直接开回去，我想累积 learning…累积 engagement」 — reuse and re-activate proven ad sets
+    instead of rebuilding.
+  - 「下次建广告不要有结束时间」 — no end_time on new ad sets. Pauses are done by the scheduled pause/recheck tasks.
+- Plan (operator 「今天晚上7点开，林書豪也加 RM50/天」): re-activate at MYT 12/3 19:00 (06:00 EST), RM50 each:
+  - A+ 新V5 120255769888460558, A+ 新V8 120255769894410558, A+ 新V6 120255769890600558, A+ 新馬 V7
+    120255804644770558 (campaign 120255769879730558)
+  - 城F 新V8 120255732348620558 (campaign 120255732277170558)
+  - 林書豪: Aug CBO 120254483482930558 set to RM50, ad set 120254483484520558, only ad 120254483493750558
+    left ACTIVE (the other 3 ads paused). Geo is IL / MA / NJ / NY / TX / Ontario with Audience Network on;
+    targeting left untouched to keep its learning.
+  - None of the 6 has an end_time. Pause at MYT 12/10 06:00, recheck 06:05; checks at 02:13 / 10:13 / 19:13
+    MYT; summary 12/10 10:13. Same rules as West (0 reg at RM100 → pause now; CPL > RM100 two checks; no
+    live-day raise).
+
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
   Thursday morning (2026-11-04 decision).
