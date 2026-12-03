@@ -457,6 +457,15 @@ lessons apply there.
   - None of the 6 has an end_time. Pause at MYT 12/10 06:00, recheck 06:05; checks at 02:13 / 10:13 / 19:13
     MYT; summary 12/10 10:13. Same rules as West (0 reg at RM100 → pause now; CPL > RM100 two checks; no
     live-day raise).
+- Operator 12/3: 「我建议要那种 1-1-3 的，不要一个campaign 一个视频而已，太没有效率了」 (EM Aug 1-1-4 Food did CPL 58,
+  見證證明 1-1-3 CPL 63 — unlike West's failed CBO tests). 「A、B、C 都要」, 「B、C 你7点一起开，D 星期日你帮我开」:
+  - A: Food campaign 120254483482930558 back to 1-1-3 at RM100 (林書豪 + Video 7 MC + 15歲; 15-16-17歲 stays off).
+  - B: 120256164340800558 / ad set 120256164341250558 — 州级 7州+Ontario × Business & Industry × 新馬V7+新V5+新V8, CBO RM60.
+  - C: 120256164342990558 / ad set 120256164344360558 — 城市级 F&R (cloned from 城F 新V8) × 新V5+新V6+新馬V7, CBO RM60.
+  - D: 120256164348800558 / ad set 120256164349310558 — 州级 Broad A+ × 新馬 H1/V7/V8/V9/V10 CBO 1-1-5 RM60;
+    reserve, the bot switches it on MYT Sun 12/6 19:00. Operator doesn't mind overlap — 「我就想看哪个有结果」.
+  - Built by scripts/build_em_dec9_cbo.py (creatives = the running EM ads' creatives; no end_time). The bot
+    switches on the 6 + A + B + C at MYT 12/3 19:00 (≈ RM470/day; RM530 from Sunday).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
