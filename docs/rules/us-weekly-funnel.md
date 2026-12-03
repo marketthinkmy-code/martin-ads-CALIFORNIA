@@ -466,6 +466,7 @@ lessons apply there.
     reserve, the bot switches it on MYT Sun 12/6 19:00. Operator doesn't mind overlap — 「我就想看哪个有结果」.
   - Built by scripts/build_em_dec9_cbo.py (creatives = the running EM ads' creatives; no end_time). The bot
     switches on the 6 + A + B + C at MYT 12/3 19:00 (≈ RM470/day; RM530 from Sunday).
+  - Operator checked B/C/D (12/3) and kept the 林書豪 ad set's Aug geo (IL/MA/NJ/NY/TX/Ontario) and Audience Network as is.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
