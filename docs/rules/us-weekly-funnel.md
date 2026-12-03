@@ -429,6 +429,16 @@ lessons apply there.
 - 12/2 (live day) operator: 「我会把 100 cpl 左右，有 leads的，都开起来」 then 「让他跑」. Ad sets the operator
   re-activates are left running untouched until the 12/3 09:00 pause (reported only). Normal rules still
   apply to the 2 never-paused ones (B&I × 新馬 V7, CBO B组 Parents).
+- 12/3 09:00: all 16 West campaigns paused (09:05 recheck clean; account has no ACTIVE campaign).
+  WEEK RESULT 11/26–12/3 (conversion, excl. engagement RM258 / 0 comments): RM4,915 / 25 Meta reg, CPL ≈ RM197.
+  - Broad A+ RM1,477 / 11 (CPL 134): 新V6 451 / 5 (90), 新V5 458 / 4 (115), 新馬 V7 369 / 2 (185), 新V8 87 / 0, V1 111 / 0.
+  - Interest RM1,543 / 10 (154): B&I × 新馬 V7 327 / 4 (82), Parents 13-17 × 新V6 193 / 2 (97), B&I × V1 460 / 3 (153),
+    B&I × 新V6 192 / 1 (192), Cartoon / F&D / Fast Food / F&R × V1 371 / 0.
+  - CBO tests RM1,896 / 4 (≈474): 1-1-3 × 3 RM321 / 0; 放量 RM423 / 1; 11/30 new-video CBO × 9 RM1,152 / 3
+    (A组 332 / 0; B组 439 / 2 — Parents V1「是誰說的？」131 / 1 + V4 38 / 1; 新馬 381 / 1 — Broad H1 115 / 1).
+  - 12/2 re-activations added RM540 / 3 reg (≈RM180 each; 新V6 +2, Parents 13-17 × 新V6 +1).
+  LESSONS: multi-video CBOs (1-1-3/4/5, 放量) failed in West — Meta piles spend on one ad and the rest never
+  learn; one-video-per-ad-set ABO did 2–3× better. Budgets started mid-KL-day spend into US night.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
