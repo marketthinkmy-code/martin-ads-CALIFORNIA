@@ -19,6 +19,10 @@ history: docs/handoff/east-midwest-session.md. Where they conflict, this file wi
 | 11 | 2027-02-10 | 2/11 12:00 | West | Qing |
 | 12 | 2027-02-17 | 2/18 09:00 | East | Shirley |
 | 13 | 2027-02-24 | 2/25 12:00 | West | Qing |
+**Operator 2026-12-07: 「美西应该不跑了。应该之后都是跑美东美中」** — West ads stop after the 12/2 live
+(加州 account stays paused); from now on only East+Midwest (美東美中) runs ads. The West rows (#5, 7, 9, 11,
+13) no longer get an ad week. The EM ad-week schedule after 12/9 is still to be confirmed with the operator.
+
 No live on 11/25 (Thanksgiving), 12/30 or 1/27 — those weeks have no side to promote, so the
 "switch sides every Thursday" rule pauses; confirm each switch-on date with the operator.
 Holiday weeks (Thanksgiving 11/26, Christmas Eve 12/24, New Year's Eve 12/31) need extra care
