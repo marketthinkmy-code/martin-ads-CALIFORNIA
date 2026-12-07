@@ -483,6 +483,16 @@ lessons apply there.
     E 120256235585090558 / ad set 120256235585560558 — 州级 7州+Ontario × Food兴趣 (A's interests moved to the EM
     geo, no TX/IL) × 林書豪 + 15歲 + V7 MC; F 120256235588060558 / ad set 120256235588390558 — B's B&I audience ×
     林書豪 + 15歲 + 新V6. Operator sets WhatsApp + strategy type by hand before they go on.
+- E/F checked by the operator (WhatsApp + strategy type) and switched on 12/7 11:45 MYT.
+- NEW AUDIENCES (operator 12/7 「还有什么全新的受众可以尝试吗？」 → 「1 - 3」), scripts/build_em_dec9_newaud.py,
+  PAUSED, RM60 each, B's targeting with only the interests swapped (IDs resolved live; Tutoring / Kumon /
+  supplements / TCM / pediatrics have no Meta interest):
+  - G 120256235943100558 / ad set 120256235943620558 — 篮球运动 (Basketball, NBA, University basketball,
+    Basketball players, Volleyball, team sport) × 林書豪 + 15歲 + 新V6
+  - H 120256235945420558 / ad set 120256235945970558 — 教育升学 (SAT, College admissions US, Private school,
+    Mathematics, Educational technology, High school) × 15歲 + 新V8 + 新V5
+  - I 120256235947920558 / ad set 120256235948460558 — 健康营养 (Human nutrition, Healthy diet, Vitamins &
+    supplements, Health and wellness, The Vitamin Shoppe) × 新V6 + 林書豪 + V7 MC
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
