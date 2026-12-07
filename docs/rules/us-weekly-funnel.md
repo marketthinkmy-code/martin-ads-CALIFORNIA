@@ -473,6 +473,16 @@ lessons apply there.
   - Operator checked B/C/D (12/3) and kept the 林書豪 ad set's Aug geo (IL/MA/NJ/NY/TX/Ontario) and Audience Network as is.
   - Reporting cadence (operator 12/3 「每 2 个小时才汇报我」 → US daytime): check + report every 2 h, MYT 19:13 → 11:13
     (06:13 → 22:13 EST); 19:13 = full report. 「待关」 confirmation needs a re-read ≥ 4 h after the first hit.
+- 12/7 01:13 MYT: C paused under the rules (RM237 / 2 reg, CPL RM119, confirmed 4 h after the first hit).
+- Raises approved by the operator: 城F 新V8 RM50 → 60 (12/6); B RM72 → 86 (planned 12/7 13:01).
+- SCALE-UP (operator 12/7, week budget RM7,000, ~RM1,966 spent by 12/7 11:13 MYT): 「還是想多用一些」
+  「現在 cpl 便宜，尽可能 scale」「建新广告 也可以，加预算也可以」.
+  - Step 1, MYT 12/7 13:01: +50% on the four winners — B → RM108, A → RM180, 新V6 → RM75, 城F → RM90 (D stays RM60).
+  - Step 2, MYT 12/8 13:01: another +50% where CPL since 12/3 ≤ RM70 and the 12/7 day held; never on the live day.
+  - New builds (scripts/build_em_dec9_scale.py, PAUSED, proven creatives only, RM100 each, no end_time):
+    E 120256235585090558 / ad set 120256235585560558 — 州级 7州+Ontario × Food兴趣 (A's interests moved to the EM
+    geo, no TX/IL) × 林書豪 + 15歲 + V7 MC; F 120256235588060558 / ad set 120256235588390558 — B's B&I audience ×
+    林書豪 + 15歲 + 新V6. Operator sets WhatsApp + strategy type by hand before they go on.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
