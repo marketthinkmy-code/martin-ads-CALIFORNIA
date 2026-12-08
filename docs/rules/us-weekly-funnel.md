@@ -493,6 +493,11 @@ lessons apply there.
     Mathematics, Educational technology, High school) × 15歲 + 新V8 + 新V5
   - I 120256235947920558 / ad set 120256235948460558 — 健康营养 (Human nutrition, Healthy diet, Vitamins &
     supplements, Health and wellness, The Vitamin Shoppe) × 新V6 + 林書豪 + V7 MC
+- SCALE-UP RESULT: the four +50% raises (12/7 13:01) collapsed the old winners' EST 12/7 day — RM417 / 1 reg by 2 PM
+  EST, while the new E/F/G/H/I spent RM365 / 4. Account EST 12/7: RM887 / 6 (CPL ~148) vs RM47–62 the days before.
+  Operator 12/8 09:50 MYT 「把 A、B、新V6、城F 调回 RM120、RM72、RM50、RM60」 → reverted and read back. Step 2 now only
+  looks at E/F/G/H/I. D paused 12/8 09:13 MYT by the rule (RM111 / 1). Lesson: a +50% jump on small proven budgets
+  reset their delivery; next time scale with new parallel campaigns (E/F worked) or +20% steps.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
