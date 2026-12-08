@@ -496,8 +496,10 @@ lessons apply there.
 - SCALE-UP RESULT: the four +50% raises (12/7 13:01) collapsed the old winners' EST 12/7 day — RM417 / 1 reg by 2 PM
   EST, while the new E/F/G/H/I spent RM365 / 4. Account EST 12/7: RM887 / 6 (CPL ~148) vs RM47–62 the days before.
   Operator 12/8 09:50 MYT 「把 A、B、新V6、城F 调回 RM120、RM72、RM50、RM60」 → reverted and read back. Step 2 now only
-  looks at E/F/G/H/I. D paused 12/8 09:13 MYT by the rule (RM111 / 1). Lesson: a +50% jump on small proven budgets
-  reset their delivery; next time scale with new parallel campaigns (E/F worked) or +20% steps.
+  looks at E/F/G/H/I. D paused 12/8 09:13 MYT by the rule (RM111 / 1). Caveat (daily read 12/8): the four were already
+  slipping before the raise (B day CPL 19 → 38 → 51, A 42 → 42 → 77) and each makes only 1–3 reg/day, so one 0-reg day
+  is partly noise; B's cost per landing-page view did double on 12/7 (5.08 → 10.04). Working lesson, not proven: scale
+  with new parallel campaigns (E/F worked) or +20% steps rather than +50% on small proven budgets.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
