@@ -504,6 +504,15 @@ lessons apply there.
   slipping before the raise (B day CPL 19 → 38 → 51, A 42 → 42 → 77) and each makes only 1–3 reg/day, so one 0-reg day
   is partly noise; B's cost per landing-page view did double on 12/7 (5.08 → 10.04). Working lesson, not proven: scale
   with new parallel campaigns (E/F worked) or +20% steps rather than +50% on small proven budgets.
+- END OF 12/9 WEEK: G/H/I paused by the rules 12/8 (none worked), 城F 新V8 + F paused 12/9 (CPL > RM100 confirmed 4 h
+  apart). Operator 12/9 21:30 MYT 「现在关吧」 → all paused early. Week total RM3,870 / 46 reg (CPL ≈ RM84) of RM7,000.
+  Survivors: 新V6 (~RM62), B (~RM62), E (~RM59), A (~RM75).
+- SALES (🇺🇸 Paid Student List, 12/10): 1 confirmed USD 997 sale from the 12/9 live — E × MAR Video 5 林書豪story; 4 more
+  12/10 USD 997 rows have no channel/UTM yet (not counted until the operator confirms). The 11/19 sale was also 林書豪 (A).
+  LESSON: 林書豪 has a high registration CPL (A: ~RM112) but sources the sales — judge creatives on sales, not CPL alone.
+- 12/16 WEEK (operator 12/10 「每周做」 + 「帮我schedule 开回去广告」): A (all 3 ads incl. 林書豪; 15-16-17歲 off) RM120,
+  B RM72, 新V6 RM50, E RM120 = RM362/day, switched on MYT 12/10 19:00; daily rule check 13:13 MYT 12/11–12/16; pause-all
+  MYT 12/17 06:00 + 06:05 recheck. Raises only after the operator confirms sales; +20% steps on the sales-sourcing campaigns.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
