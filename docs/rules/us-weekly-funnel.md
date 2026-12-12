@@ -513,6 +513,15 @@ lessons apply there.
 - 12/16 WEEK (operator 12/10 「每周做」 + 「帮我schedule 开回去广告」): A (all 3 ads incl. 林書豪; 15-16-17歲 off) RM120,
   B RM72, 新V6 RM50, E RM120 = RM362/day, switched on MYT 12/10 19:00; daily rule check 13:13 MYT 12/11–12/16; pause-all
   MYT 12/17 06:00 + 06:05 recheck. 12/9 week = 1 sale on RM3,870 (about break-even on ad spend) → no raise; hold RM362/day. Raise later only on more sales, in +20% steps on the sales-sourcing campaigns.
+- 12/12 (EST 12/10–12/11, RM721 / 5, CPL ≈ RM144): only A held (RM239 / 4). B (RM145 / 0) and 新V6 (RM107 / 0) paused by
+  the 0-reg rule (operator 「全部照你建议」); E 「待关」 (RM230 / 1) with a 4 h recheck.
+- NEW BUILDS 12/12 (operator 「两个」), scripts/build_em_dec16_lal.py, PAUSED, RM100 each, no end_time:
+  L 120256336365160558 / ad set 120256336365260558 — 付费学员 Lookalike US 1% (audience 120256336365100558, seed
+  120256336364620558 = 117 hashed buyers from the 🇺🇸 Paid Student List, built in this account) on B's targeting minus
+  interests, Advantage+ audience OFF × 林書豪 + 华人孩子（双语）+ V7 MC.
+  W 120256336366320558 / ad set 120256336366450558 — A's Food兴趣 targeting 1:1 × 华人孩子（双语）+ 林書豪 (CBO 1-1-2).
+  Note: 华人孩子 had already spent ≈ RM1,360 / 10 reg (CPL ≈ RM136) in this account across Aug–Nov tests — not the
+  ~RM700 in the Aug handoff. 15歲 is NOT a new-test candidate: Aug paid data = many registrations, few sales.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
