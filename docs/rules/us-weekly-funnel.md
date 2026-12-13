@@ -522,6 +522,11 @@ lessons apply there.
   W 120256336366320558 / ad set 120256336366450558 — A's Food兴趣 targeting 1:1 × 华人孩子（双语）+ 林書豪 (CBO 1-1-2).
   Note: 华人孩子 had already spent ≈ RM1,360 / 10 reg (CPL ≈ RM136) in this account across Aug–Nov tests — not the
   ~RM700 in the Aug handoff. 15歲 is NOT a new-test candidate: Aug paid data = many registrations, few sales.
+- 12/12–12/13: E paused by the rule (RM259 / 2, CPL ≈ RM130, 4 h recheck). The 林書豪 ads in L and W were DISAPPROVED by Meta
+  after the operator's WhatsApp edit made new creatives; the operator could not get them back (same video still runs in A).
+  L paused 12/13 by the 0-reg rule (RM112 / 0, ran without 林書豪). W 「待关」 (RM108 / 1). A held (RM418 / 6, CPL ≈ RM70).
+  Lesson: a new ad reusing a proven creative can still be rejected after the WhatsApp edit — check review status right after
+  switch-on and keep the old live ad as the fallback.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
