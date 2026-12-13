@@ -527,6 +527,11 @@ lessons apply there.
   L paused 12/13 by the 0-reg rule (RM112 / 0, ran without 林書豪). W 「待关」 (RM108 / 1). A held (RM418 / 6, CPL ≈ RM70).
   Lesson: a new ad reusing a proven creative can still be rejected after the WhatsApp edit — check review status right after
   switch-on and keep the old live ad as the fallback.
+- RULE (operator 2026-12-13): 「新广告都不要用林书豪了，如果 A 里的那支还在跑，就继续跑」 — no 林書豪 (MAR Video 5) creative in ANY new
+  build; the existing 林書豪 ad in A (120254483493750558) keeps running. A raised RM120 → RM144 (12/13). New 12/13 builds, all
+  without 林書豪: A2 copy of A (120256347908720558, 15歲 + V7 MC), R1 再营销 暖受众 (120256348572850558; audiences 报名页访客 30天
+  120256348567550558 + 专页/IG 互动 60天 120256348567820558), R2 再邀请 过去报名者 16–90天 (120256348574630558; audience
+  120256348568050558), R3 Advantage+ 全自动受众 (120256348576520558) — scripts/build_em_dec16_a2.py, build_em_dec16_warm.py.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
