@@ -532,6 +532,8 @@ lessons apply there.
   without 林書豪: A2 copy of A (120256347908720558, 15歲 + V7 MC), R1 再营销 暖受众 (120256348572850558; audiences 报名页访客 30天
   120256348567550558 + 专页/IG 互动 60天 120256348567820558), R2 再邀请 过去报名者 16–90天 (120256348574630558; audience
   120256348568050558), R3 Advantage+ 全自动受众 (120256348576520558) — scripts/build_em_dec16_a2.py, build_em_dec16_warm.py.
+- W raises (operator 「W 加预算」, +20% steps): RM100 → RM120 (MYT 12/13 ~23:56), RM120 → RM144 (MYT 12/14 09:51, W at
+  RM218 / 6 since 12/12, CPL ≈ RM36). 12/14 09:14 MYT: A2 「待关」 (RM100.19 / 1), 4 h recheck at 13:25 MYT.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
