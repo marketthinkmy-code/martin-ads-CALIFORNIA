@@ -537,6 +537,9 @@ lessons apply there.
 - RULE (operator 2026-12-14): 「给我完整 campaign 名字，不要给我字母」 — every report names campaigns by their full Meta
   campaign name, never by internal letters (A, W, A2, R1…).
 - 12/14 11:13 MYT: 「US East+Midwest | Advantage+ 全自动受众 | CBO 1-1-3 | 12/16」 paused by the 0-reg rule (RM106 / 0).
+- 12/14 13:13–14:40 MYT: Meta insights outage (MCP + Graph [400] intermittent); status reads still worked. Fallback read-only
+  workflow adbot-em-week-read.yml added. 14:42 MYT: 「US East-Midwest | Food兴趣 | CBO 1-1-3 | A2 copy | 12/16」 paused by the
+  「待关」 rule (RM119 / 1, CPL RM119, over RM100 since 09:14). EST 12/13 day: RM667 / 6.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
