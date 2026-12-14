@@ -551,6 +551,9 @@ lessons apply there.
   versions, Audience Network removed) — all approved. 12/14 MYT 13:00–~23:30: Meta reporting outage (status page: Ads
   Reporting + creation/editing 'high disruptions'); EST 12/14 showed RM0 until ~EST 10:00, then data resumed.
 - 12/15 01:14 MYT: 「US East+Midwest | 再营销 暖受众 | CBO 1-1-3 | 12/16」 paused by the 0-reg rule (RM103 / 0).
+  At 05:13 a delayed registration showed up (RM110 / 1, CPL RM110 > RM100) — after the reporting outage, registrations can
+  arrive hours late; with CPL still > RM100 it stays paused (待关 outcome). 12/15 05:14 MYT: 「US East+Midwest | 再邀请 过去报名者
+  16–90天 | CBO 1-1-3 | 12/16」 paused by the 0-reg rule (RM114 / 0).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
