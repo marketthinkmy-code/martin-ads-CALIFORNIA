@@ -547,6 +547,10 @@ lessons apply there.
   6071631541183; excludes 15-day registrants + buyers. Creatives = top US paid-sales creatives in this account, no 林書豪:
   华人孩子（双语）32 sales, 孩子要長到175以上 4, 吃饭喝水咬咬吞 4, 15-16-17歲孩子 2 (EM), 孩子160有機會突破175嗎 2.
   Built PAUSED (scripts/build_em_dec16_wealth.py).
+  Switched on 12/14 20:51 MYT (operator 「done，财富兴趣开吧」); operator edited the 5 ads in Power Editor first (new creative
+  versions, Audience Network removed) — all approved. 12/14 MYT 13:00–~23:30: Meta reporting outage (status page: Ads
+  Reporting + creation/editing 'high disruptions'); EST 12/14 showed RM0 until ~EST 10:00, then data resumed.
+- 12/15 01:14 MYT: 「US East+Midwest | 再营销 暖受众 | CBO 1-1-3 | 12/16」 paused by the 0-reg rule (RM103 / 0).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
