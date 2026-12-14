@@ -536,6 +536,7 @@ lessons apply there.
   RM218 / 6 since 12/12, CPL ≈ RM36). 12/14 09:14 MYT: A2 「待关」 (RM100.19 / 1), 4 h recheck at 13:25 MYT.
 - RULE (operator 2026-12-14): 「给我完整 campaign 名字，不要给我字母」 — every report names campaigns by their full Meta
   campaign name, never by internal letters (A, W, A2, R1…).
+- 12/14 11:13 MYT: 「US East+Midwest | Advantage+ 全自动受众 | CBO 1-1-3 | 12/16」 paused by the 0-reg rule (RM106 / 0).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
