@@ -540,6 +540,13 @@ lessons apply there.
 - 12/14 13:13–14:40 MYT: Meta insights outage (MCP + Graph [400] intermittent); status reads still worked. Fallback read-only
   workflow adbot-em-week-read.yml added. 14:42 MYT: 「US East-Midwest | Food兴趣 | CBO 1-1-3 | A2 copy | 12/16」 paused by the
   「待关」 rule (RM119 / 1, CPL RM119, over RM100 since 09:14). EST 12/13 day: RM667 / 6.
+- 12/14 20:00 MYT build (operator: 「1-1-5 财富 keywords no advantage+ 35-60，你 pick 变现最好的 5 个广告内容」): campaign
+  120256366547690558 「US East+Midwest | 财富兴趣 | CBO 1-1-5 | 12/16」 RM100, ad set 120256366548860558 — 7州+Ontario, 35–60,
+  Advantage+ audience off, one OR group: First-class travel 6003076027139, Wealth management 6003484864669, Investor
+  6003587074473, portfolio (finance) 6003686523238, High-net-worth individual 6007695620311, behavior Engaged shoppers
+  6071631541183; excludes 15-day registrants + buyers. Creatives = top US paid-sales creatives in this account, no 林書豪:
+  华人孩子（双语）32 sales, 孩子要長到175以上 4, 吃饭喝水咬咬吞 4, 15-16-17歲孩子 2 (EM), 孩子160有機會突破175嗎 2.
+  Built PAUSED (scripts/build_em_dec16_wealth.py).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
