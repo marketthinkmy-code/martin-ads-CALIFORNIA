@@ -534,6 +534,8 @@ lessons apply there.
   120256348568050558), R3 Advantage+ 全自动受众 (120256348576520558) — scripts/build_em_dec16_a2.py, build_em_dec16_warm.py.
 - W raises (operator 「W 加预算」, +20% steps): RM100 → RM120 (MYT 12/13 ~23:56), RM120 → RM144 (MYT 12/14 09:51, W at
   RM218 / 6 since 12/12, CPL ≈ RM36). 12/14 09:14 MYT: A2 「待关」 (RM100.19 / 1), 4 h recheck at 13:25 MYT.
+- RULE (operator 2026-12-14): 「给我完整 campaign 名字，不要给我字母」 — every report names campaigns by their full Meta
+  campaign name, never by internal letters (A, W, A2, R1…).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
