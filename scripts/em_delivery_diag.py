@@ -24,8 +24,7 @@ def safe(g, path, params):
 def main() -> None:
     g = graph_client(load_settings())
     show("ACCOUNT", safe(g, ACCT, {"fields": "account_status,disable_reason,spend_cap,amount_spent,balance,"
-                                             "is_prepay_account,currency,timezone_name,funding_source_details,"
-                                             "adtrust_dsl"}))
+                                             "is_prepay_account,currency,timezone_name,funding_source_details"}))
     for lvl in ("campaigns", "adsets", "ads"):
         rows = g._get_all(f"{ACCT}/{lvl}", {"fields": "id,name,effective_status,configured_status,issues_info,"
                                                      "recommendations", "limit": 200,
