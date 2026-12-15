@@ -570,6 +570,8 @@ lessons apply there.
   Also reopened 「US East+Midwest | 州级 7州+Ontario | CBO 1-1-3 | Food兴趣 | 12/9 scale」 (RM120; its 林書豪 ad sold on 12/10) with
   only 林書豪 running (15歲 + V7 MC ads paused). Other EM sales creatives (old, other campaigns): 15-16-17歲孩子 2 sales (Aug),
   孩子15歲以上 1 sale (Sep, Broad A+) — not reopened.
+  12/15 22:54 MYT (operator 「要」): 「US East+Midwest | 财富兴趣 | CBO 1-1-5 | 12/16」 reopened with only 「Video: 15-16-17歲孩子」
+  running (other 4 ads paused), exempt like the 林書豪 campaigns.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
