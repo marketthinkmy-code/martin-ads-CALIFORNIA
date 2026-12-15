@@ -567,6 +567,9 @@ lessons apply there.
   Food兴趣 | CBO 1-1-2 | 华人孩子+林書豪 | 12/16」 RM144 (RM475 / 6, CPL RM79).
 - EXCEPTION (operator 12/15 22:42 MYT 「有成交的…就开回去吧」): ads with a paid-sales history are reopened and exempt from the
   CPL rule until the 06:00 pause-all. Reopened: 「US East-Midwest | Food兴趣 x 4强素材 | 1-1-4」 with only its 林書豪 ad running.
+  Also reopened 「US East+Midwest | 州级 7州+Ontario | CBO 1-1-3 | Food兴趣 | 12/9 scale」 (RM120; its 林書豪 ad sold on 12/10) with
+  only 林書豪 running (15歲 + V7 MC ads paused). Other EM sales creatives (old, other campaigns): 15-16-17歲孩子 2 sales (Aug),
+  孩子15歲以上 1 sale (Sep, Broad A+) — not reopened.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
