@@ -561,6 +561,10 @@ lessons apply there.
   paused; the 林書豪 ad runs alone at RM144 to the live, judged on its own CPL. Sales check (🇺🇸 Paid list UTM): the 11/19 sale
   came from this campaign's 林書豪 ad (an Aug-28 registrant); the 12/10 sale came from the 林書豪 ad in 「…| Food兴趣 | 12/9 scale」
   — same video + Food interest, different campaign. Lesson: credit sales to video × audience, name the campaign precisely.
+- RULE CHANGE (operator 2026-12-15 22:39 MYT 「超过 100 就关呀」): spend ≥ RM100 and CPL > RM100 → pause immediately, no 4-hour
+  「待关」 wait and no asking first — including the 林書豪 ad. Applied at once: 「US East+Midwest | 财富兴趣 | CBO 1-1-5 | 12/16」
+  (RM130 / 1) and 「US East-Midwest | Food兴趣 x 4强素材 | 1-1-4」 (林書豪 RM434 / 4) paused. Left running: 「US East+Midwest |
+  Food兴趣 | CBO 1-1-2 | 华人孩子+林書豪 | 12/16」 RM144 (RM475 / 6, CPL RM79).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
