@@ -557,6 +557,10 @@ lessons apply there.
 - EST 12/14 day: RM455 / 2 reg (weakest day; reporting outage). 12/15 13:14 MYT: 「US East-Midwest | Food兴趣 x 4强素材 | 1-1-4」
   「待关」 (RM722 / 7, CPL RM103; 林書豪 RM362/4, 15歲 RM328/3, V7 MC RM33/0); recheck 17:25 MYT; operator asked whether to
   keep it (sales source) or pause only 15歲 + V7 MC. The +20% raise for it is off (CPL > RM85). 「财富兴趣」 first reg (RM83 / 1).
+- DECISION (operator 12/15 16:27 MYT 「好的」): in 「US East-Midwest | Food兴趣 x 4强素材 | 1-1-4」 only the 15歲 + V7 MC ads were
+  paused; the 林書豪 ad runs alone at RM144 to the live, judged on its own CPL. Sales check (🇺🇸 Paid list UTM): the 11/19 sale
+  came from this campaign's 林書豪 ad (an Aug-28 registrant); the 12/10 sale came from the 林書豪 ad in 「…| Food兴趣 | 12/9 scale」
+  — same video + Food interest, different campaign. Lesson: credit sales to video × audience, name the campaign precisely.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
