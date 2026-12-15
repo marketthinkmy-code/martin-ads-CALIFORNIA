@@ -565,6 +565,8 @@ lessons apply there.
   「待关」 wait and no asking first — including the 林書豪 ad. Applied at once: 「US East+Midwest | 财富兴趣 | CBO 1-1-5 | 12/16」
   (RM130 / 1) and 「US East-Midwest | Food兴趣 x 4强素材 | 1-1-4」 (林書豪 RM434 / 4) paused. Left running: 「US East+Midwest |
   Food兴趣 | CBO 1-1-2 | 华人孩子+林書豪 | 12/16」 RM144 (RM475 / 6, CPL RM79).
+- EXCEPTION (operator 12/15 22:42 MYT 「有成交的…就开回去吧」): ads with a paid-sales history are reopened and exempt from the
+  CPL rule until the 06:00 pause-all. Reopened: 「US East-Midwest | Food兴趣 x 4强素材 | 1-1-4」 with only its 林書豪 ad running.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
