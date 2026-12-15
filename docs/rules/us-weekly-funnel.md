@@ -572,6 +572,13 @@ lessons apply there.
   孩子15歲以上 1 sale (Sep, Broad A+) — not reopened.
   12/15 22:54 MYT (operator 「要」): 「US East+Midwest | 财富兴趣 | CBO 1-1-5 | 12/16」 reopened with only 「Video: 15-16-17歲孩子」
   running (other 4 ads paused), exempt like the 林書豪 campaigns.
+- 12/15 23:34 MYT the operator reopened by hand (「我把之前的都重开了」): 「US East+Midwest | 城市级 | F&R | 新影片 V1–V8」
+  (新V8 ad set RM60), 「US East+Midwest | 州级 7州+Ontario | CBO 1-1-3 | Business & Industry | 林書豪+15歲+新V6 | 12/9 scale」
+  (RM100), 「US East+Midwest | Broad A+ | 新影片 V1–V8」 (新V5 / 新馬V7 / 新V6, RM50 each) and 「US East+Midwest | 州级 7州+Ontario |
+  CBO 1-1-3 | Business & Industry | 12/9 live」 (RM72). None has a sale in the paid list, so the CPL rule applies, counted only on
+  spend since the reopen (fresh RM100 test per budget owner) unless the operator says otherwise.
+- 12/15 ~23:45 MYT (operator 「花太少了」 → 「可以，加」): 「US East+Midwest | Food兴趣 | CBO 1-1-2 | 华人孩子+林書豪 | 12/16」 raised
+  RM144 → RM173 (+20%); read back ACTIVE at RM173.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
