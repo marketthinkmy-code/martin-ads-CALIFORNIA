@@ -606,6 +606,9 @@ lessons apply there.
   nothing ACTIVE. 21:30 pause task deleted (not needed); 21:35 recheck kept.
   END OF 12/16 WEEK: RM3,533 / 24 reg, CPL ≈ RM147 (12/9 week: RM3,870 / 46, CPL ≈ RM84). Best this week: B&I 林書豪+15歲+新V6
   12/9 scale (CPL ≈ RM44 since 12/15; its 林書豪 ad RM43 / 3). Sales verdict after the 12/16 live from the paid list.
+- 12/16 21:35 recheck: all 40 EM campaigns PAUSED. Operator 21:4x 「先不要开广告」: EM stays OFF until the operator says
+  otherwise — no reopen schedule exists; the 2-hourly report task is disabled. Do not reopen or build anything without an
+  explicit operator go-ahead.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
