@@ -597,6 +597,9 @@ lessons apply there.
   12/9 scale (RM111 / 2 since 12/15; its 林書豪 ad RM43 / 3 this week), Broad A+ 新V5 / 新V6, B&I 12/9 live, 城市级 F&R 新V8,
   Food兴趣 × 13–17岁孩子父母. Lesson: sales-history exemptions let three campaigns run at CPL RM125–195 — next week apply the
   CPL rule to every campaign from the start.
+- 12/16 ~21:08 MYT operator 「21:30 关」 (same as the 12/9 live, paused MYT 12/9 21:30): pause-all moved from MYT 12/17
+  06:00 to MYT 12/16 21:30 (trig_013BDzXSEmkEiBEHnuCvPgC5), recheck to 21:35 (trig_01UqiuYk4n2w1pGw8TQdKUKW). Last
+  2-hourly report MYT 21:13; the 12/17 01:13–05:13 live-day reports disabled.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
