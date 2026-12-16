@@ -600,6 +600,12 @@ lessons apply there.
 - 12/16 ~21:08 MYT operator 「21:30 关」 (same as the 12/9 live, paused MYT 12/9 21:30): pause-all moved from MYT 12/17
   06:00 to MYT 12/16 21:30 (trig_013BDzXSEmkEiBEHnuCvPgC5), recheck to 21:35 (trig_01UqiuYk4n2w1pGw8TQdKUKW). Last
   2-hourly report MYT 21:13; the 12/17 01:13–05:13 live-day reports disabled.
+- 12/16 21:14 MYT: 「US East+Midwest | 州级 7州+Ontario | CBO 1-1-3 | Business & Industry | 12/9 live」 paused by the 0-reg
+  rule (RM115 / 0 since the reopen). 21:16 MYT operator 「现在关」 → the last four paused at once (B&I 林書豪+15歲+新V6 12/9
+  scale RM176 / 4 since 12/15, Broad A+ 新影片 V1–V8, 城市级 F&R 新影片, Food兴趣 × 13–17岁孩子父母 RM67 / 0); read back —
+  nothing ACTIVE. 21:30 pause task deleted (not needed); 21:35 recheck kept.
+  END OF 12/16 WEEK: RM3,533 / 24 reg, CPL ≈ RM147 (12/9 week: RM3,870 / 46, CPL ≈ RM84). Best this week: B&I 林書豪+15歲+新V6
+  12/9 scale (CPL ≈ RM44 since 12/15; its 林書豪 ad RM43 / 3). Sales verdict after the 12/16 live from the paid list.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
