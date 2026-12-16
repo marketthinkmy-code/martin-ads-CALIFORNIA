@@ -579,6 +579,14 @@ lessons apply there.
   spend since the reopen (fresh RM100 test per budget owner) unless the operator says otherwise.
 - 12/15 ~23:45 MYT (operator 「花太少了」 → 「可以，加」): 「US East+Midwest | Food兴趣 | CBO 1-1-2 | 华人孩子+林書豪 | 12/16」 raised
   RM144 → RM173 (+20%); read back ACTIVE at RM173.
+- 12/16 ~09:40 MYT (operator 「我还可以怎么建」 → 「可以 建 现在，也加」):
+  · 「US East+Midwest | Broad A+ | 新影片 V1–V8」 ad sets 新V5 + 新V6 RM50 → RM60 (+20%, before the live day starts at
+    MYT 13:00); read back ACTIVE at RM60. 新馬V7 stays off (operator switched it off again at 23:36).
+  · Built PAUSED 「US East+Midwest | 州级 7州+Ontario | CBO 1-1-3 | Food兴趣 × 13–17岁孩子父母 | 12/16」 (120256391622070558,
+    RM100, age 35–55, Advantage+ audience off): Food 1-1-4 interests AND Parents with teenagers (13-17) 6023005681983;
+    ads 15-16-17歲 + 孩子15歲以上 + Video 6 (no 林書豪). Why: all buyers' children are 10+; CA's food-interest-AND-parents
+    audience sold. Script: scripts/build_em_dec16_food_teen_parents.py. Untested combos checked first: 健康营养 / 教育升学 /
+    篮球运动 新受众, Broad A+ 新馬 5 支 and 城市级 F&R 12/9 live all ran 12/9 week at CPL > RM100.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
