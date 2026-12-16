@@ -587,6 +587,9 @@ lessons apply there.
     ads 15-16-17歲 + 孩子15歲以上 + Video 6 (no 林書豪). Why: all buyers' children are 10+; CA's food-interest-AND-parents
     audience sold. Script: scripts/build_em_dec16_food_teen_parents.py. Untested combos checked first: 健康营养 / 教育升学 /
     篮球运动 新受众, Broad A+ 新馬 5 支 and 城市级 F&R 12/9 live all ran 12/9 week at CPL > RM100.
+  · Operator switched it on at MYT 10:32 (new creative versions in Power Editor, IG Explore removed); delivering 11:07.
+- 12/16 13:14 MYT (EST day 12/15 closed: RM970 / 3): 「US East+Midwest | Food兴趣 | CBO 1-1-2 | 华人孩子+林書豪 | 12/16」
+  paused by rule — RM606 / 6, CPL RM101 (> RM100). Week at that point RM3,272 / 22 (CPL ≈ RM149).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
