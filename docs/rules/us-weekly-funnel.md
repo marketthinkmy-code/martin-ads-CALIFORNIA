@@ -590,6 +590,13 @@ lessons apply there.
   · Operator switched it on at MYT 10:32 (new creative versions in Power Editor, IG Explore removed); delivering 11:07.
 - 12/16 13:14 MYT (EST day 12/15 closed: RM970 / 3): 「US East+Midwest | Food兴趣 | CBO 1-1-2 | 华人孩子+林書豪 | 12/16」
   paused by rule — RM606 / 6, CPL RM101 (> RM100). Week at that point RM3,272 / 22 (CPL ≈ RM149).
+- 12/16 ~16:15 MYT (operator: 「我看到有些星期四到现在的广告，cpl 有点贵」 → 「跟你的建議，3 个豁免的 campaign 都关掉」):
+  exemption ended. Paused 「US East+Midwest | 州级 7州+Ontario | CBO 1-1-3 | Food兴趣 | 12/9 scale」 (RM390 / 2, CPL RM195;
+  its 林書豪 RM137 / 0 since 12/10), 「US East+Midwest | 财富兴趣 | CBO 1-1-5 | 12/16」 (RM183 / 1) and 「US East-Midwest |
+  Food兴趣 x 4强素材 | 1-1-4」 (RM877 / 7, CPL RM125). Read back PAUSED. Left running (≈ RM452/day): B&I 林書豪+15歲+新V6
+  12/9 scale (RM111 / 2 since 12/15; its 林書豪 ad RM43 / 3 this week), Broad A+ 新V5 / 新V6, B&I 12/9 live, 城市级 F&R 新V8,
+  Food兴趣 × 13–17岁孩子父母. Lesson: sales-history exemptions let three campaigns run at CPL RM125–195 — next week apply the
+  CPL rule to every campaign from the start.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
