@@ -609,6 +609,10 @@ lessons apply there.
 - 12/16 21:35 recheck: all 40 EM campaigns PAUSED. Operator 21:4x 「先不要开广告」: EM stays OFF until the operator says
   otherwise — no reopen schedule exists; the 2-hourly report task is disabled. Do not reopen or build anything without an
   explicit operator go-ahead.
+- 12/17 15:00 MYT sales check (operator 「直播后帮我对付费学员表看成交」): the paid tab has 3 rows dated 2026-12-17 (rows
+  158–160, $997 each) but no contact, webinar (K) or UTM (L–N) yet — not attributable; possibly placeholders (as with the
+  blank 11/19 / 11/26 rows). New read-only workflow adbot-us-match-new-sales.yml (scripts/us_match_new_sales.py) matches new
+  sales to 🇺🇸 Register inside the runner and prints only date / amount / source / UTM. Re-check MYT 12/18 12:30.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
