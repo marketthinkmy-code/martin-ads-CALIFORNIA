@@ -1,0 +1,27 @@
+name: adbot · US match new sales to registrations (read-only, no PII printed)
+
+on:
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Purchase date from (YYYY-MM-DD)"
+        required: true
+        default: "2026-12-16"
+
+jobs:
+  match:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install .
+      - name: Match
+        env:
+          ADBOT_ROOT: ${{ github.workspace }}
+          ADBOT_CONFIG: ${{ github.workspace }}/config/config.yaml
+          GOOGLE_SERVICE_ACCOUNT_JSON_B64: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON_B64 }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          SINCE: ${{ github.event.inputs.since }}
+        run: python -u scripts/us_match_new_sales.py
