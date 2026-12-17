@@ -613,6 +613,7 @@ lessons apply there.
   158–160, $997 each) but no contact, webinar (K) or UTM (L–N) yet — not attributable; possibly placeholders (as with the
   blank 11/19 / 11/26 rows). New read-only workflow adbot-us-match-new-sales.yml (scripts/us_match_new_sales.py) matches new
   sales to 🇺🇸 Register inside the runner and prints only date / amount / source / UTM. Re-check MYT 12/18 12:30.
+  Operator 12/17: 「不是真的成交」 — rows 158–160 are placeholders, not sales. 12/16 live: 0 confirmed sales so far.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
