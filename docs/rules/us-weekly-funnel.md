@@ -615,6 +615,8 @@ lessons apply there.
   sales to 🇺🇸 Register inside the runner and prints only date / amount / source / UTM. Re-check MYT 12/18 12:30.
   Operator 12/17: 「不是真的成交」 — rows 158–160 are placeholders, not sales. 12/16 live: 0 confirmed sales so far.
   12/18 12:30 MYT re-check: sheet unchanged (no new rows from 12/16 on) — still 0 confirmed sales; asked the operator.
+  Operator 12/18: 「没有成交」 — FINAL: 12/16 EM live = 0 sales on RM3,533 ad spend (24 reg). Last two EM lives: 1 sale on
+  RM7,403. EM ads stay OFF until the operator decides; any restart should change the creative first (CTR fell 7.7% → 5.0%).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
