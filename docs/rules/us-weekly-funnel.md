@@ -618,6 +618,22 @@ lessons apply there.
   Operator 12/18: 「没有成交」 — FINAL: 12/16 EM live = 0 sales on RM3,533 ad spend (24 reg). Last two EM lives: 1 sale on
   RM7,403. EM ads stay OFF until the operator decides; any restart should change the creative first (CTR fell 7.7% → 5.0%).
 
+### East+Midwest 12/31 new hooks (operator 2026-12-29)
+- Operator brief: 6 new videos (Drive 马丁 US H1#–H6#, scripts 「马丁 美国 NOV 2026 Video Scripts」 Hook 1–6), 2 campaigns
+  × 3 ads, start 12/31 00:00. Audience pick from the US paid list (74 ad-attributed US sales, Canada + email excluded):
+  parents audiences 27, Food 17, F&R 10, Broad 7, other 13. Operator chose kids 3–17 and the ad set names
+  「Food & Drink + Bread + Milk」 / 「Parents 3-17 + Engaged」; ad names 「Hook N：標題」 (MY format).
+- Copy (operator, 繁體): per-ad opening (4–5 lines) + the operator's fixed common block and ending (👨‍🏫 想讓孩子健康長高？…
+  hashtags), verbatim, converted to 繁體. Stored in scripts/data/em_dec31_copy.json.
+- Built PAUSED 12/29 (scripts/build_em_dec31_hooks.py, run 52529322005), RM100/day CBO each, age 35–65, Advantage+ audience
+  off, geo / placements from the 7州+Ontario B&I ad set, exclude 15-day registrants + buyers, ad set start 2026-12-31
+  00:00 MYT (= 12/30 11:00 EST), no end_time:
+  · 120256570896810558 「US East+Midwest | 州级 7州+Ontario | CBO 1-1-3 | Food & Drink + Bread + Milk | Hook 1–3 | 12/31」
+    ad set 120256570897170558; ads Hook 1 120256570905290558, Hook 2 120256570912880558, Hook 3 120256570926300558.
+  · 120256570926800558 「US East+Midwest | 州级 7州+Ontario | CBO 1-1-3 | Parents 3-17 + Engaged | Hook 4–6 | 12/31」
+    ad set 120256570928220558; ads Hook 4 120256571037590558, Hook 5 120256571070880558, Hook 6 120256571079230558.
+  Operator to set strategy type / IG account / placements by hand, then switch on.
+
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
   Thursday morning (2026-11-04 decision).
