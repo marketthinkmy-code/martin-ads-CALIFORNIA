@@ -635,6 +635,9 @@ lessons apply there.
   Operator to set strategy type / IG account / placements by hand, then switch on.
   Parents 3-17 + Engaged is one OR group (parents 3–17 OR Engaged Shoppers OR shopping interests), as in Nov; operator
   12/29 「保持原样」 — keep it as is.
+- Monitoring (operator 12/29 「要，开始投放后照规则盯，每2小时汇报」): scheduled tasks trig_01CVVXq1ZmfvjXyf5LDz2VA6 (12/31)
+  and trig_01YAt9HrLTMY7XhDdb7TSbbf (January), MYT :13 at 01/03/05/07/09/11/13/19/21/23. Rules per ad and per campaign:
+  ≥ RM100 with 0 reg → pause; ≥ RM100 and CPL > RM100 → pause; ⚠ RM85–100; no raises without the operator.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
