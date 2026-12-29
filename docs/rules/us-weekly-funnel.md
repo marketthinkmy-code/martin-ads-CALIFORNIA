@@ -633,6 +633,8 @@ lessons apply there.
   · 120256570926800558 「US East+Midwest | 州级 7州+Ontario | CBO 1-1-3 | Parents 3-17 + Engaged | Hook 4–6 | 12/31」
     ad set 120256570928220558; ads Hook 4 120256571037590558, Hook 5 120256571070880558, Hook 6 120256571079230558.
   Operator to set strategy type / IG account / placements by hand, then switch on.
+  Parents 3-17 + Engaged is one OR group (parents 3–17 OR Engaged Shoppers OR shopping interests), as in Nov; operator
+  12/29 「保持原样」 — keep it as is.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
