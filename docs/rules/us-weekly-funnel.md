@@ -638,6 +638,13 @@ lessons apply there.
 - Monitoring (operator 12/29 「要，开始投放后照规则盯，每2小时汇报」): scheduled tasks trig_01CVVXq1ZmfvjXyf5LDz2VA6 (12/31)
   and trig_01YAt9HrLTMY7XhDdb7TSbbf (January), MYT :13 at 01/03/05/07/09/11/13/19/21/23. Rules per ad and per campaign:
   ≥ RM100 with 0 reg → pause; ≥ RM100 and CPL > RM100 → pause; ⚠ RM85–100; no raises without the operator.
+- Reopen (operator 12/30 「Okay」 to the review of all paused EM campaigns, 11/1–12/16 numbers): at MYT 12/31 00:00
+  (trig_01LS5gw3rz6T8yfms51kcmcJ) activate 「US East+Midwest | 州级 7州+Ontario | CBO 1-1-3 | Business & Industry |
+  林書豪+15歲+新V6 | 12/9 scale」 (RM401 / 6, CPL RM67; RM100) and 「US East+Midwest | Broad A+ | 新影片 V1–V8」 (RM3,473 / 46,
+  CPL RM76; only 新V5 + 新V6 ad sets, RM60 each). Not reopened: Food 1-1-4 and Food 12/9 scale (CPL ≈ RM90 overall but
+  RM125–200 last week, and they overlap the new Food & Drink + Bread + Milk campaign), B&I 12/9 live (0 reg after the
+  12/15 reopen), 华人孩子+林書豪 (RM101), 城市级 F&R (RM106 / RM119), all 12/16-week tests. Daily total with the two new
+  campaigns ≈ RM420. Monitors updated to cover all four; reopened ones counted from 12/30 EST.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
