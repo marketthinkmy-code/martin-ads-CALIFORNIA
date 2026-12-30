@@ -645,6 +645,17 @@ lessons apply there.
   RM125–200 last week, and they overlap the new Food & Drink + Bread + Milk campaign), B&I 12/9 live (0 reg after the
   12/15 reopen), 华人孩子+林書豪 (RM101), 城市级 F&R (RM106 / RM119), all 12/16-week tests. Daily total with the two new
   campaigns ≈ RM420. Monitors updated to cover all four; reopened ones counted from 12/30 EST.
+- BUDGET RULE (operator 12/30): every new campaign / ad set starts at ≤ RM100/day (also 1-1-3 CBO); scale later in +20%
+  steps with the operator's OK. Weekly target ≈ RM5,000.
+- SG/MY videos for the US (operator 12/30 「照三个方案建」): the 16 new SG/MY hooks (Drive folder 1iuXZfRz…, scripts 「马丁 新马
+  NOV 2026 Video Scripts」) were transcribed (adbot-transcribe-drive-videos.yml). Not for the US — they name 新馬 / Malaysia /
+  Singapore / Milo: H2, H6, H8, H11, H12, H14, H16. MY winners checked (MY repo adbot-inspect-videos.yml): Sinus Hook Edit 08 ✅
+  (country list only), 我13歲173 ✅, MAY Hook 1 ✗ (「400 多個馬來西亞和新加坡的家庭」). Built PAUSED, RM100 CBO each, start 12/31
+  00:00 MYT (scripts/build_em_dec31_sgmy.py, run 52670715614; copy scripts/data/em_dec31_sgmy_copy.json):
+  · 120256577447600558 「… | Broad Advantage+ | 新馬 生長板 H3/H5/H13 | 12/31」 (Advantage+ audience on, 25–65 / suggest 35–65)
+  · 120256577534040558 「… | Family & Relationships | 新馬 基因 H10/H9/H7 | 12/31」
+  · 120256577580110558 「… | Health & Wellness | 新馬赢家 | 12/31」 (H15 購物車, Sinus Hook Edit 08, 我13歲173)
+  Daily total if all switched on: RM720 (≈ RM5,040 / week). Monitors cover all seven campaigns.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
