@@ -1,0 +1,41 @@
+name: adbot · transcribe Drive videos (read-only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch1:
+        description: "label=driveId,label=driveId"
+        required: true
+      batch2:
+        required: false
+        default: ""
+      batch3:
+        required: false
+        default: ""
+      batch4:
+        required: false
+        default: ""
+
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        batch: [batch1, batch2, batch3, batch4]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install . faster-whisper
+      - name: Transcribe
+        if: ${{ github.event.inputs[matrix.batch] != '' }}
+        env:
+          ADBOT_ROOT: ${{ github.workspace }}
+          ADBOT_CONFIG: ${{ github.workspace }}/config/config.yaml
+          GOOGLE_SERVICE_ACCOUNT_JSON_B64: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON_B64 }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          DRIVE_IDS: ${{ github.event.inputs[matrix.batch] }}
+        run: python -u scripts/transcribe_drive_videos.py
