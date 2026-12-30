@@ -660,6 +660,9 @@ lessons apply there.
   read-back showed the five new campaigns and the three SG/MY ad sets still PAUSED at their own level. Activated them via
   adbot-set-status (run 52681276158): five campaigns + 3 ad sets → ACTIVE; all 15 ads ACTIVE. No spend before the ad set
   start 2026-12-31 00:00 MYT. The two old campaigns still reopen at 00:00 via trig_01LS5gw3rz6T8yfms51kcmcJ.
+- 12/31 00:00 MYT reopen done (run 52786714908): 「… | Business & Industry | 林書豪+15歲+新V6 | 12/9 scale」 and 「US East+Midwest |
+  Broad A+ | 新影片 V1–V8」 ACTIVE; in Broad A+ only 新V5 / 新V6 ad sets ACTIVE (all others PAUSED). Running now: 7 campaigns, 20
+  ads, RM720/day. No ad disapproved among the running ones.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
