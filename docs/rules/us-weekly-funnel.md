@@ -656,6 +656,10 @@ lessons apply there.
   · 120256577534040558 「… | Family & Relationships | 新馬 基因 H10/H9/H7 | 12/31」
   · 120256577580110558 「… | Health & Wellness | 新馬赢家 | 12/31」 (H15 購物車, Sinus Hook Edit 08, 我13歲173)
   Daily total if all switched on: RM720 (≈ RM5,040 / week). Monitors cover all seven campaigns.
+- 12/30 ~12:40 MYT operator 「我开启了」 (edited the ads in Power Editor; Audience Network now off on all five ad sets) but the
+  read-back showed the five new campaigns and the three SG/MY ad sets still PAUSED at their own level. Activated them via
+  adbot-set-status (run 52681276158): five campaigns + 3 ad sets → ACTIVE; all 15 ads ACTIVE. No spend before the ad set
+  start 2026-12-31 00:00 MYT. The two old campaigns still reopen at 00:00 via trig_01LS5gw3rz6T8yfms51kcmcJ.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
