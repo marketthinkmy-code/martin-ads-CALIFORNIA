@@ -663,6 +663,10 @@ lessons apply there.
 - 12/31 00:00 MYT reopen done (run 52786714908): 「… | Business & Industry | 林書豪+15歲+新V6 | 12/9 scale」 and 「US East+Midwest |
   Broad A+ | 新影片 V1–V8」 ACTIVE; in Broad A+ only 新V5 / 新V6 ad sets ACTIVE (all others PAUSED). Running now: 7 campaigns, 20
   ads, RM720/day. No ad disapproved among the running ones.
+- 12/31 ~02:02 MYT operator 「广告先暂时关掉，星期五 1 号 早上 10am 才开」: all seven campaigns paused at campaign level (run
+  52808516049; read back, nothing ACTIVE). First hour 12/31 00:00–01:13: RM86 / 1 reg (新馬 Hook 13). Reopen scheduled Fri
+  2027-01-01 10:00 MYT (trig_01QsUchxL1HcdStKSJB2ogX5); the 12/31 monitor trigger disabled; the January monitor stays silent
+  until the reopen and reports from 1/1 11:13 MYT.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
