@@ -680,6 +680,9 @@ lessons apply there.
   RM108.13 / 1 (CPL 108), 「… | Family & Relationships | 新馬 基因 H10/H9/H7 | 12/31」 RM102.40 / 1 (CPL 102), 「… | Parents
   3-17 + Engaged | Hook 4–6 | 12/31」 RM105.26 / 0 → all PAUSED, read back. Only 「… | Health & Wellness | 新馬赢家 | 12/31」
   still running (RM112.33 / 2, CPL 56; 新馬 Video：我13歲身高173 RM89.77 / 2), RM100/day. Total RM800.83 / 7 reg, CPL 114.
+- 1/1 22:29 MYT operator 「把关的那些帮我开回去，因为我发现我忘记换了热气，所以才会导致到 CPL 高。我现在换。」: the six paused
+  campaigns re-activated (run 53151917216); read back: 7 campaigns / 8 ad sets ACTIVE (Broad A+ 新影片 only 新V5 / 新V6), RM720/day.
+  RM100 rules reset: from now they count only spend / reg after the reopen (baselines stored in trig_01YAt9HrLTMY7XhDdb7TSbbf).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
