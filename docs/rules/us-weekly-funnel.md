@@ -669,6 +669,9 @@ lessons apply there.
   until the reopen and reports from 1/1 11:13 MYT.
 - 2027-01-01 10:01 MYT reopen done (run 53072912426): all seven campaigns ACTIVE, 8 ad sets (Broad A+ 新影片 only 新V5 / 新V6),
   20 ads ACTIVE, none disapproved. RM720/day. 2-hourly monitor resumes 11:13 MYT.
+- 1/1 13:13 MYT rule pause (run 53093138749): 「US East+Midwest | Broad A+ | 新影片 V1–V8」 RM120.79 / 0 reg since 12/30 EST
+  (新V5 RM61.42, 新V6 RM59.37) → campaign ≥ RM100 with 0 reg → PAUSED. Read back PAUSED. 6 campaigns left, RM600/day.
+  ⚠ 「… | Business & Industry | 林書豪+15歲+新V6 | 12/9 scale」 RM98.42 / 1 (CPL 98, in RM85–100 band).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
