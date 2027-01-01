@@ -672,6 +672,10 @@ lessons apply there.
 - 1/1 13:13 MYT rule pause (run 53093138749): 「US East+Midwest | Broad A+ | 新影片 V1–V8」 RM120.79 / 0 reg since 12/30 EST
   (新V5 RM61.42, 新V6 RM59.37) → campaign ≥ RM100 with 0 reg → PAUSED. Read back PAUSED. 6 campaigns left, RM600/day.
   ⚠ 「… | Business & Industry | 林書豪+15歲+新V6 | 12/9 scale」 RM98.42 / 1 (CPL 98, in RM85–100 band).
+- 1/1 19:13 MYT rule pause (run 53130517972), since 12/30 EST: 「… | Business & Industry | 林書豪+15歲+新V6 | 12/9 scale」
+  RM130.05 / 1 (CPL 130; ad MAR Video 5 林書豪story DISAPPROVED by Meta 1/1 04:07 EST) and 「… | Food & Drink + Bread + Milk |
+  Hook 1–3 | 12/31」 RM113.00 / 1 (CPL 113; all from Hook 3 RM90) → CPL > RM100 → both PAUSED, read back. 4 campaigns left,
+  RM400/day. Total since start RM704.95 / 5 reg. Broad A+ 新影片 (paused 13:13) got a late reg: RM125.03 / 1.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
