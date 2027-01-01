@@ -676,6 +676,10 @@ lessons apply there.
   RM130.05 / 1 (CPL 130; ad MAR Video 5 林書豪story DISAPPROVED by Meta 1/1 04:07 EST) and 「… | Food & Drink + Bread + Milk |
   Hook 1–3 | 12/31」 RM113.00 / 1 (CPL 113; all from Hook 3 RM90) → CPL > RM100 → both PAUSED, read back. 4 campaigns left,
   RM400/day. Total since start RM704.95 / 5 reg. Broad A+ 新影片 (paused 13:13) got a late reg: RM125.03 / 1.
+- 1/1 21:13 MYT rule pause (run 53143541554), since 12/30 EST: 「… | Broad Advantage+ | 新馬 生長板 H3/H5/H13 | 12/31」
+  RM108.13 / 1 (CPL 108), 「… | Family & Relationships | 新馬 基因 H10/H9/H7 | 12/31」 RM102.40 / 1 (CPL 102), 「… | Parents
+  3-17 + Engaged | Hook 4–6 | 12/31」 RM105.26 / 0 → all PAUSED, read back. Only 「… | Health & Wellness | 新馬赢家 | 12/31」
+  still running (RM112.33 / 2, CPL 56; 新馬 Video：我13歲身高173 RM89.77 / 2), RM100/day. Total RM800.83 / 7 reg, CPL 114.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
