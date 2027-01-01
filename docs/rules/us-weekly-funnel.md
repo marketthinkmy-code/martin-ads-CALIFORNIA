@@ -667,6 +667,8 @@ lessons apply there.
   52808516049; read back, nothing ACTIVE). First hour 12/31 00:00–01:13: RM86 / 1 reg (新馬 Hook 13). Reopen scheduled Fri
   2027-01-01 10:00 MYT (trig_01QsUchxL1HcdStKSJB2ogX5); the 12/31 monitor trigger disabled; the January monitor stays silent
   until the reopen and reports from 1/1 11:13 MYT.
+- 2027-01-01 10:01 MYT reopen done (run 53072912426): all seven campaigns ACTIVE, 8 ad sets (Broad A+ 新影片 only 新V5 / 新V6),
+  20 ads ACTIVE, none disapproved. RM720/day. 2-hourly monitor resumes 11:13 MYT.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
