@@ -687,6 +687,8 @@ lessons apply there.
   (Food Hook 1–3 RM94 / 4; B&I 12/9 scale RM123 / 3; Parents Hook 4–6 RM108 / 2 — Hook 6 got both).
 - 1/2 13:13 MYT rule pause (run 53252820033): 「… | Broad Advantage+ | 新馬 生長板 H3/H5/H13 | 12/31」 since reopen RM101.06 / 1
   (CPL 101 > RM100) → PAUSED, read back. 6 campaigns left, RM620/day. ⚠ Broad A+ 新影片 since reopen RM182.65 / 2 (CPL 91).
+- 1/2 14:54 MYT operator 「可以 加」: +20% on the two best since reopen — 「… | Food & Drink + Bread + Milk | Hook 1–3 | 12/31」
+  and 「… | Business & Industry | 林書豪+15歲+新V6 | 12/9 scale」 RM100 → RM120 (run 53262837072, read back RM120). Total RM660/day.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
