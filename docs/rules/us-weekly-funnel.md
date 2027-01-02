@@ -689,6 +689,9 @@ lessons apply there.
   (CPL 101 > RM100) → PAUSED, read back. 6 campaigns left, RM620/day. ⚠ Broad A+ 新影片 since reopen RM182.65 / 2 (CPL 91).
 - 1/2 14:54 MYT operator 「可以 加」: +20% on the two best since reopen — 「… | Food & Drink + Bread + Milk | Hook 1–3 | 12/31」
   and 「… | Business & Industry | 林書豪+15歲+新V6 | 12/9 scale」 RM100 → RM120 (run 53262837072, read back RM120). Total RM660/day.
+- 1/2 19:13 MYT rule pause (run 53289452312): 「… | Family & Relationships | 新馬 基因 H10/H9/H7 | 12/31」 since reopen
+  RM102.79 / 0 → PAUSED, read back. 5 campaigns left, RM560/day. Since reopen total RM895.35 / 14 (CPL 64); Broad A+ 新影片
+  RM206.49 / 4 (CPL 52). ⚠ Health & Wellness 新馬赢家 RM98.12 / 0.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
