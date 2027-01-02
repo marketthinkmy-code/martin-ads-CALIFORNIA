@@ -692,6 +692,9 @@ lessons apply there.
 - 1/2 19:13 MYT rule pause (run 53289452312): 「… | Family & Relationships | 新馬 基因 H10/H9/H7 | 12/31」 since reopen
   RM102.79 / 0 → PAUSED, read back. 5 campaigns left, RM560/day. Since reopen total RM895.35 / 14 (CPL 64); Broad A+ 新影片
   RM206.49 / 4 (CPL 52). ⚠ Health & Wellness 新馬赢家 RM98.12 / 0.
+- 1/2 21:13 MYT rule pause (run 53302363756): 「… | Health & Wellness | 新馬赢家 | 12/31」 since reopen RM117.32 / 0 → PAUSED,
+  read back. 4 campaigns left (Food RM120, B&I RM120, Parents RM100, Broad A+ 新影片 2×RM60) = RM460/day. Since reopen
+  RM1,003 / 14 (CPL 72). Meta: account 「Payment Needed」 1/2 06:47 EST → billed, Active again 06:57 EST.
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
