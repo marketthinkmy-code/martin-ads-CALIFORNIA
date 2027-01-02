@@ -683,6 +683,10 @@ lessons apply there.
 - 1/1 22:29 MYT operator 「把关的那些帮我开回去，因为我发现我忘记换了热气，所以才会导致到 CPL 高。我现在换。」: the six paused
   campaigns re-activated (run 53151917216); read back: 7 campaigns / 8 ad sets ACTIVE (Broad A+ 新影片 only 新V5 / 新V6), RM720/day.
   RM100 rules reset: from now they count only spend / reg after the reopen (baselines stored in trig_01YAt9HrLTMY7XhDdb7TSbbf).
+- EST 1/1 full day (7 campaigns): RM1,086.13 / 15 reg, CPL 72. Since reopen to 1/2 13:13 MYT: RM789.56 / 12 reg, CPL 66
+  (Food Hook 1–3 RM94 / 4; B&I 12/9 scale RM123 / 3; Parents Hook 4–6 RM108 / 2 — Hook 6 got both).
+- 1/2 13:13 MYT rule pause (run 53252820033): 「… | Broad Advantage+ | 新馬 生長板 H3/H5/H13 | 12/31」 since reopen RM101.06 / 1
+  (CPL 101 > RM100) → PAUSED, read back. 6 campaigns left, RM620/day. ⚠ Broad A+ 新影片 since reopen RM182.65 / 2 (CPL 91).
 
 ## Timing
 - No scheduled start/end times on ad sets. The operator switches sides by hand on Malaysia
